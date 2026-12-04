@@ -1,0 +1,25 @@
+# Core packages for the textbook (Python 3.12, CPU)
+torch
+torchvision
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+jupyter
+ipykernel
+ipywidgets
+tqdm
+pillow
+opencv-python
+torchsummary
+torchmetrics
+tensorboard
+tensorboardX
+statsmodels
+nltk
+gensim
+transformers
+MiniSom
+requests
